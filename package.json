@@ -1,10 +1,10 @@
 {
   "name": "moviebox-pro-tv-arabic",
-  "version": "0.5.4-ar.2",
+  "version": "0.5.4-ar.3",
   "description": "Premium TV interface, remote search and a built-in player for MovieBox Pro in TizenBrew.",
   "license": "MIT",
   "packageType": "mods",
-  "appName": "MovieBox Pro TV Arabic",
+  "appName": "MovieBox Pro TV Arabic 0.5.4-ar.3",
   "websiteURL": "https://www.movieboxpro.app/",
   "main": "tv.js",
   "evaluateScriptOnDocumentStart": false,
